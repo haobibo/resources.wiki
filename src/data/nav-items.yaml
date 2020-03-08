@@ -1,0 +1,7 @@
+- title: Notes
+  pages:
+    - path: /notes
+
+- title: About
+  pages:
+  - path: /about
