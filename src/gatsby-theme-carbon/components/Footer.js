@@ -20,7 +20,7 @@ const links = {
 };
 
 const Avatar = () => (
- <img src={avatar} style={{height: '20px', fill: 'balck', marginTop: '10px' }} ></img>
+ <img src={avatar} alt="avatar" style={{height: '20px', fill: 'balck', marginTop: '10px' }} ></img>
 );
 
 const CustomFooter = () => <Footer links={links} Content={Content} Logo={Avatar} />;
