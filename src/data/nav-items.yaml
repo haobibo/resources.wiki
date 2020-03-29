@@ -1,6 +1,9 @@
 - title: Notes
   pages:
-    - path: /notes
+  - title: Overview
+    path: /notes
+  - title: Campus Talk Slides at BUPT
+    path: /notes/2019-talk-bupt
 
 - title: About
   pages:

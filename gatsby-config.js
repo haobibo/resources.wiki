@@ -21,6 +21,7 @@ module.exports = {
       resolve: 'gatsby-theme-carbon',
       options: {
         isSearchEnabled: true,
+        iconPath: './src/images/avatar.jpg',
         repository: {
           baseUrl: 'https://github.com/haobibo/haobibo.github.io',
           branch: 'src',
